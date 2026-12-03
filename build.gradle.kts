@@ -46,6 +46,7 @@ subprojects {
         }
     }
     plugins.withType<MavenPublishBasePlugin> {
+        pluginManager.apply("dokkaDocumentation")
         the<MavenPublishBaseExtension>().apply {
             val isReleaseBuild = providers.gradleProperty("release").orNull.toBoolean()
             publishToMavenCentral(false)
