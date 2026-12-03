@@ -53,7 +53,7 @@ subprojects {
             excludeSignatureChecksums(false)
             configure(
                 KotlinMultiplatform(
-                    javadocJar = JavadocJar.Empty(),
+                    javadocJar = JavadocJar.Dokka("dokkaGeneratePublicationHtml"),
                     sourcesJar = true,
                 )
             )
